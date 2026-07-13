@@ -1,0 +1,57 @@
+CUSTOMER SALES ANALYSIS
+
+=====================================
+
+Test Case 1
+Load Sales Dataset
+Expected: Dataset loads successfully
+Status: PASS
+
+=====================================
+
+Test Case 2
+Load Customer Dataset
+Expected: Dataset loads successfully
+Status: PASS
+
+=====================================
+
+Test Case 3
+Missing Value Detection
+Expected: Missing values identified correctly
+Status: PASS
+
+=====================================
+
+Test Case 4
+Duplicate Detection
+Expected: Duplicate records detected correctly
+Status: PASS
+
+=====================================
+
+Test Case 5
+GroupBy Analysis
+Expected: Sales grouped successfully
+Status: PASS
+
+=====================================
+
+Test Case 6
+Pivot Table Creation
+Expected: Pivot table generated successfully
+Status: PASS
+
+=====================================
+
+Test Case 7
+Visualization Generation
+Expected: All charts saved successfully
+Status: PASS
+
+=====================================
+
+Test Case 8
+Business Insights
+Expected: Sales and customer insights generated
+Status: PASS
